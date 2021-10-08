@@ -25,12 +25,16 @@ sbatch run_observability.sbatch
 
 You can change the SLURM settings - notably the maximum run time and the number of nodes - by editing the first lines in the script.
 
+## Visualize the sensitivity of a model output in time and space
+
 You can visually investigate spread across the ensemble with the `analyze_observability.py` in the `parsac` directory:
 
 ```
 python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE>            # for a Hovmuller plot (time/depth) of the cv
 python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE> --depth 0  # for a timeseries of spread at depth 0 m
 ```
+
+## Analyze: obtain sensitivity metrics
 
 To obtain sensitivity metrics per target that can be compared between models:
 
