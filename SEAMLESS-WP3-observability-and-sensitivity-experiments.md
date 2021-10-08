@@ -24,7 +24,7 @@ python analyze_observability.py northsea_observability.pickle result.nc <VARIABL
 Analysis:
 
 ```
-parsac sensitivity analyze northsea_observability.pickle
+parsac sensitivity analyze northsea_observability.pickle cv
 ```
 
-The metric we use is the coefficient of variation of output [indicators], divided by coefficient of variation of input [observable].
+The metric we use here (method `cv`) is the coefficient of variation of output [indicators], divided by coefficient of variation of input [observable].
