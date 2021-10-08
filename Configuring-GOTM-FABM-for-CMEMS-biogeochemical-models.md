@@ -24,9 +24,15 @@ For the spin-up simulation, we recommend using nudging on an annual time scale (
 
 You should apply similar relaxation to temperature and salinity: `temperature/relax/tau` and `salinity/relax/tau` in `gotm.yaml`.
 
-## Additional GOTM settings
+## Additional settings
 
 * Make sure FABM is active: in `gotm.yaml`, set `fabm/use` to `true`.
 * Check the model time step (`time/dt` in `gotm.yaml`): a typical value to use for biogeochemistry is 600 s (whereas a physics-only simulation may use 1800 s)
 * Allow GOTM to repair (clip) the model state if values go out of bounds: set `fabm/repair_state` in `gotm.yaml` to `true`.
 * Make sure all model outputs of interest are saved. The easiest way to achieve this is by making sure there is one entry (file) in the `output` section of `gotm.yaml` that includes all variables. That means it has `- source: /*` listed under `variables`.
+
+## Using restarts
+
+GOTM will always write out the final state of the model at the end of a simulation to a file `restart.nc`.
+
+You can optionally start GOTM from this saved state by setting `restart/load` to `true` in `gotm.yaml`. In this case, the information under `fabm/input` will not be used to initialize biogeochemical variables. However, any nudging settings (`relax_tau` < 1e15) will still be respected. If you want a free-running biogeochemical simulation after loading the restart, i.e., without relaxing biogeochemistry towards observations, you should comment out any `relax_tau` lines under `fabm/input`.
