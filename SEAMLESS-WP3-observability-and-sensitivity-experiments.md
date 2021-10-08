@@ -1,6 +1,6 @@
 # Observability experiments
 
-*Note:* this describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated - for that, see [Indicators](Indicators) and [Observation Sets](Observation-sets), as well as examples under [`parsac/BATS-ERSEM`](https://github.com/BoldingBruggeman/seamless-notebooks/tree/master/parsac/BATS-ERSEM). The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
+*Note:* this describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated - for that, see [Indicators](Indicators) and [Observation Sets](Observation-sets), as well as examples under [`parsac/BATS-ERSEM`](https://github.com/BoldingBruggeman/seamless-notebooks/tree/master/parsac/BATS-ERSEM). The examples below use [the northsea xml configuration](https://github.com/BoldingBruggeman/seamless-notebooks/blob/master/parsac/northsea_observability.xml) as example - replace this (and the corresponding pickle name) with your own.
 
 ## Sampling
 
@@ -34,7 +34,7 @@ python analyze_observability.py northsea_observability.pickle result.nc <VARIABL
 python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE> --depth 0
 ```
 
-The first line in the above generates a Hovmuller plot of the coefficient of variation across the ensemble.
+The first line in the above generates a Hovmöller plot of the coefficient of variation across the ensemble.
 The second line shows a time series of the spread across the ensemble at a particular depth. Here that is the surface (`--depth 0`) - change as appropriate.
 
 ## Analyze: obtain sensitivity metrics
