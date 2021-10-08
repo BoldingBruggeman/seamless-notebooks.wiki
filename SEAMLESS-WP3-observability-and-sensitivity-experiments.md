@@ -6,7 +6,7 @@ Sampling: random from univariate distribution with ensemble size 100:
 parsac sensitivity sample random northsea_observability.xml northsea_observability.pickle --dir /g100_work/tra21_seamless/<MODEL>/<EXP> random 100
 ```
 
-Thge `--dir` switch above makes parsac generate a separate setup directory for every ensemble member, which takes time and disk space, but ensures the full model results for the ensemble will remain available for analysis afterwards. For `<MODEL>` we recommend the name of the biogeochemical model (ERGOM, ERSEM, BFM, ECOSMO, PISCES). `<EXP>` is the name of the experiment, for instance, to indicate which observable was perturbed (e.g. `OC` for "ocean colour"). Note that:
+The `--dir` switch above makes parsac generate a separate setup directory for every ensemble member, which takes time and disk space, but ensures the full model results for the ensemble will remain available for analysis afterwards. For `<MODEL>` we recommend the name of the biogeochemical model (ERGOM, ERSEM, BFM, ECOSMO, PISCES). `<EXP>` is the name of the experiment, for instance, to indicate which observable was perturbed (e.g. `OC` for "ocean colour"). Note that:
 
 * If you ran the above command without `--dir ...`, parsac will compute the target metrics (`targets` section in the xml file) from each GOTM result. Then it will discard those results - only the target values are saved!
 * If you do use `--dir`, you will have to add the argument `--model` when calling "parsac run". That's done inside the `run_observability.sbatch` job submission script.
