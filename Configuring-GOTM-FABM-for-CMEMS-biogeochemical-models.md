@@ -12,8 +12,8 @@ You can prescribe depth-varying initial conditions for biogeochemical variables.
       method: file​
       file: <PATH>​
       column: 1                     # column in the data file, optional, defaults to 1 
-      scale_factor: <SCALE_FACTOR>  # scale factor to apply to data from file, optional​, ddefaults to 1.
-      relax_tau: <RELAX_TAU>        # relaxation time scale in seconds, optional​, defaults to "no relaxation"
+      scale_factor: <SCALE_FACTOR>  # scale factor to apply to data from file, optional​, defaults to 1.
+      relax_tau: <RELAX_TAU>        # relaxation time scale in seconds, optional​, defaults to 1e15 for "no relaxation"
 ```
 
 * `<VARIABLENAME>` is the name of the state variable in your biogeochemical model for which you want to prescribe initial conditions. `<PATH>` must be set to the file with the initial profile(s).
