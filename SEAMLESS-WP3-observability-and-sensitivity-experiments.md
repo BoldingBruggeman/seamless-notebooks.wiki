@@ -1,6 +1,6 @@
 # Observability experiments
 
-*Note:* this describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated. The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
+*Note:* this describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated - for that, see [Indicators](Indicators) and [Observation-sets](Observation-sets), as well as examples under `parsac/BATS-ERSEM`. The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
 
 ## Sampling
 
