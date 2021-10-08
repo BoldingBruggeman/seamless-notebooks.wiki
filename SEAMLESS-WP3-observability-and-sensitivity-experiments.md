@@ -1,6 +1,6 @@
-*Note:* this document describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated. The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
-
 # Observability experiments
+
+*Note:* this describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated. The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
 
 ## Sampling
 
@@ -30,8 +30,8 @@ You can change the SLURM settings - notably the maximum run time and the number 
 You can visually investigate spread across the ensemble with the `analyze_observability.py` in the `parsac` directory:
 
 ```
-python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE>            # for a Hovmuller plot (time/depth) of the cv
-python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE> --depth 0  # for a timeseries of spread at depth 0 m
+python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE>
+python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE> --depth 0
 ```
 
 The first line in the above generates a Hovmuller plot of the coefficient of variation across the ensemble.
@@ -46,3 +46,13 @@ parsac sensitivity analyze northsea_observability.pickle cv
 ```
 
 The metric we use here (method `cv`) is the coefficient of variation of output [indicators], divided by coefficient of variation of input [observable]. A value above 1 indicates the response in the indicator is greater that the original perturbation (the signal is amplified); a value below 1 indicates the indicator response is smaller than the perturbation (the signal is dampened).
+
+# Sensitivity experiments
+
+## Generate a list of parameters to perturb
+
+The script `parsac/extract_parameters.py` can extract all (numeric) parameters from a fabm.yaml file and convert those to xml. This xml can then be inserted in the `<parameters>...</parameters> section in the parsac xml configuration file. The script takes two arguments:
+* the path to your fabm.yaml file (default configurations are provided at `bgc-configs`
+* [optional] a `--scale` argument specifying how much to perturb the parameters. It defaults to 0.3, which means the minimum and maximum of each parameter will be set to 0.7 and 1.3 times the original value (-30%, +30%), respectively.
+
+The script will automatically generate xml for all real-valued parameters. For integer values parameters, it will generate equivalent but commented-out lines. That is because in most cases, these parameters *only* take integer values (e.g., if they are switches, or specify a method to use); perturbing such parameters with a percentage makes no sense. However, it may be that the parameter in question *does* take real values, but was set by the user to an integer values. For such cases, you can manually remove the comment markers `<!--` and `-->` again.
