@@ -34,6 +34,9 @@ python analyze_observability.py northsea_observability.pickle result.nc <VARIABL
 python analyze_observability.py northsea_observability.pickle result.nc <VARIABLE> --depth 0  # for a timeseries of spread at depth 0 m
 ```
 
+The first line in the above generates a Hovmuller plot of the coefficient of variation across the ensemble.
+The second line shows a time series of the spread across the ensemble at a particular depth. Here that is the surface (`--depth 0`) - change as appropriate.
+
 ## Analyze: obtain sensitivity metrics
 
 To obtain sensitivity metrics per target that can be compared between models:
