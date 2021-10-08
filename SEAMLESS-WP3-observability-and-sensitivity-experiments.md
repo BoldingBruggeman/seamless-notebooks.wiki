@@ -1,4 +1,4 @@
-*Note:* this document describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated.
+*Note:* this document describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated. The examples below use the northsea xml configuration as example - replace this (and the corresponding pickle name) with your own.
 
 # Observability experiments
 
@@ -14,6 +14,8 @@ The `--dir` switch above makes parsac generate a separate setup directory for ev
 
 * If you ran the above command without `--dir ...`, parsac will compute the target metrics (`targets` section in the xml file) from each GOTM result. Then it will discard those results - only the target values are saved!
 * If you do use `--dir`, you will have to add the argument `--model` when calling "parsac run". That's done inside the `run_observability.sbatch` job submission script.
+
+## Run
 
 Now run GOTM in parallel:
 
