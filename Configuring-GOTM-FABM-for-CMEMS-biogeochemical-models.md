@@ -20,7 +20,7 @@ You can prescribe depth-varying initial conditions for biogeochemical variables.
 * `<SCALE_FACTOR>` is the factor with whihc the profiles in the data file need to be multiplied to arrive at the units used by the model. For instance, if observations are in mmol carbon but the model uses mg carbon, you will put a value of 12 (approximately) for `<SCALE_FACTOR>`. If the units of the data file and the model happen to match, use a `<SCALE_FACTOR>` of 1. 
 * `<RELAX_TAU>` is the time scale for nudging model results: a source term `(y_obs - y) / <RELAX_TAU>` will be added to the variable (use a value of 1e15 for `<RELAX_TAU` to disable nudging)
 
-For the spin-up simulation, we recommend using nudging on an annual time scale (`<RELAX_TAU` = 3.15e7).
+For the spin-up simulation, we recommend using nudging on an annual time scale (`<RELAX_TAU>` = 3.15e7).
 
 You should apply similar relaxation to temperature and salinity: `temperature/relax/tau` and `salinity/relax/tau` in `gotm.yaml`.
 
