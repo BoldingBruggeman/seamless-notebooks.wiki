@@ -1,6 +1,10 @@
+*Note:* this document describes the parsac workflow *after* the xml file with perturbed variables and targeted outputs has been prepared. It does not go into how these are formulated.
+
 # Observability experiments
 
-Sampling: random from univariate distribution with ensemble size 100:
+## Sampling
+
+We investigate one "observable variable" at a time. For each ensemble member, the value of this variable is drawn at random from a univariate distribution. We use an ensemble size of 100. To achieve this, we call parsac like this.
 
 ```
 parsac sensitivity sample random northsea_observability.xml northsea_observability.pickle --dir /g100_work/tra21_seamless/<MODEL>/<EXP> random 100
