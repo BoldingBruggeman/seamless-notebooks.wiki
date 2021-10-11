@@ -23,7 +23,7 @@ Now run GOTM in parallel:
 sbatch run_observability.sbatch
 ```
 
-You can change the SLURM settings - notably the maximum run time (`--time`) and the number of nodes (`--nodes`) - by editing [the first lines in the script](https://github.com/BoldingBruggeman/seamless-notebooks/blob/76da305641f481c0a45fcbf80cbd1c0a9ec86e07/parsac/run_observability.sbatch#L2-L10). `--cpus-per-task` must match the total number of cores available on a single node; that is 48 on G100, but can differ on other clusters.
+You can change the SLURM settings - notably the maximum run time (`--time`) and the number of nodes (`--nodes`) - by editing [the first lines in the script](https://github.com/BoldingBruggeman/seamless-notebooks/blob/76da305641f481c0a45fcbf80cbd1c0a9ec86e07/parsac/run_observability.sbatch#L2-L10). `--cpus-per-task` *must* match the total number of cores available on a single node; that is 48 on G100, but can differ on other clusters.
 
 ## Visualize the sensitivity of a model output in time and space
 
