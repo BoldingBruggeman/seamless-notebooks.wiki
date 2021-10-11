@@ -67,4 +67,4 @@ We investigate the sensitivity of both [indicators](Indicators) and [observables
 parsac sensitivity sample random northsea_sensitivity.xml northsea_sensitivity.pickle --dir /g100_work/tra21_seamless/<MODEL>/<EXP> random <N>
 ```
 
-where `<N>` is 30 times the number of free parameters (those listed in the `<parameters>...</parameters>` section in the parsac xml configuration file).
+where `<N>` is 30 times the number of free parameters (those listed in the `<parameters>...</parameters>` section in the parsac xml configuration file). As for in observability experiments, you can either save the entire ensemble by specifying `--dir ...` (as above), or allow parsac to process one simulation at a time and only save the values of the targets by omitting `--dir`. The latter may be preferable if the generation of directories for the entire ensemble takes a lot of time and/or if the storage requirements are excessive.
