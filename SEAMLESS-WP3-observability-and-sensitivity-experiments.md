@@ -35,7 +35,7 @@ python analyze_observability.py northsea_observability.pickle result.nc <VARIABL
 ```
 
 The first line in the above generates a Hovmöller plot of the coefficient of variation across the ensemble.
-The second line shows a time series of the spread across the ensemble at a particular depth. Here that is the surface (`--depth 0`) - change as appropriate.
+The second line shows a time series of the spread across the ensemble (minimum, 25th percentile, median, 75th percentile, maximum) at a particular depth. Here that is the surface (`--depth 0`) - change as appropriate.
 
 Note that the result file (`result.nc` in the above example) *must* be the relative path to a NetCDF output in the GOTM setup directory. The script will itself prepend the full path of the ensemble members' own individual directories when reading data.
 
