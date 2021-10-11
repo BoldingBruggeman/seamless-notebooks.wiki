@@ -58,3 +58,13 @@ The script `parsac/extract_parameters.py` can extract all (numeric) parameters f
 * [optional] a `--scale` argument specifying how much to perturb the parameters. It defaults to 0.3, which means the minimum and maximum of each parameter will be set to 0.7 and 1.3 times the original value (-30%, +30%), respectively.
 
 The script will automatically generate xml for all real-valued parameters. For integer-valued parameters, it will generate equivalent but commented-out lines. That is because in most cases, these parameters *only* take integer values (e.g., if they are switches, or specify a method to use); perturbing such parameters with a percentage makes no sense. However, it may be that the parameter in question *does* take real value, but was set by the user to an integer values. For such cases, you can manually remove the comment markers `<!--` and `-->`.
+
+## Sampling
+
+We investigate the sensitivity of the indicators and observables to all model parameters simultaneously. For each ensemble member, the value of this variable is drawn at random from a univariate distribution. We use an ensemble size of 30 times the number of parameters. To achieve this, we call parsac like this.
+
+```
+parsac sensitivity sample random northsea_sensitivity.xml northsea_sensitivity.pickle --dir /g100_work/tra21_seamless/<MODEL>/<EXP> random <N>
+```
+
+where `<N>` is 30 times the number of free parameters (those listed in the `<parameters>...</parameters>` section in the parsac xml configuration file).
