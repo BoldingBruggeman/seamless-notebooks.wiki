@@ -61,7 +61,7 @@ The script will automatically generate xml for all real-valued parameters. For i
 
 ## Sampling
 
-We investigate the sensitivity of both [indicators](Indicators) and [observables](Observation-sets) to all model parameters simultaneously. For each ensemble member, the value of this variable is drawn at random from a univariate distribution. We use an ensemble size of 30 times the number of parameters. To achieve this, we call parsac like this.
+We investigate the sensitivity of both [indicators](Indicators) and [observables](Observation-sets) to all model parameters simultaneously. For each ensemble member, the value of every parameter is drawn at random from a univariate distribution. We use an ensemble size of 30 times the number of parameters. To achieve this, we call parsac like this.
 
 ```
 parsac sensitivity sample random northsea_sensitivity.xml northsea_sensitivity.pickle --dir /g100_work/tra21_seamless/<MODEL>/<EXP> random <N>
