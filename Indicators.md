@@ -4,9 +4,9 @@ We gather here the definitions of indicators, and related properties. Note that 
 
 | Indicator                                      | short ref     | Units            |
 |------------------------------------------------|---------------|------------------|
-| Non-living particulate organic carbon          |  nlpoc        | mmolC/m³         |
+| Non-living particulate organic carbon          |  nlpoc        | mmolC/m²         |
 | Trophic Efficiency                             |  troph        | -                |
-| Net Primary Production                         |  npp          | mmolC/m³/d       |
+| Net Primary Production                         |  npp          | mmolC/m²/d       |
 | pH                                             |  pH           | -                |
 | O2                                             |  O2           | mmolO2/m³        |
 | Large Phytoplankton Dominance                  |  lpr          | -                |
@@ -23,7 +23,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - spatial : ...
 - temporal : ...
 - python formula : (([**MODEL_DEF**]*h)[:,145:].sum(axis=1)/h[:,145:].sum(axis=1)).mean(axis=0)
-- units : mmolC/m³
+- units : mmolC/m²
 - long ref : non-living_particulate_organic_carbon
 - short ref : nlpoc
 - MODEL_DEF: 
@@ -59,7 +59,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - spatial : ...
 - temporal : ...
 - python formula : ([**MODEL_DEF**]*h)[:,145:].sum(axis=1).mean(axis=0)
-- units : mmolC/m2/d
+- units : mmolC/m²/d
 - long ref : net_primary_production
 - short ref : npp
 - MODEL_DEF :
