@@ -43,7 +43,7 @@ Given the above we can use the following forms for:
 *Model*\_*Site*\_*Period*\_*Observation*_Observability.xml
 
 * Summary file for observability :  
-/g100_work/tra21_seamless/SENSITIVITY_RESULTS/*Model*/*Model*\_*Site*\_*Period*\_*Observation*_Observability.txt
+/g100_work/tra21_seamless/RESULTS_OBSERVABILITY/*Model*/*Model*\_*Site*\_*Period*\_*Observation*_Observability.txt
 
 * Pickle files (given with the sampling command) : 
 *Model*\_*Site*\_*Period*\_*Observation*_Observability.pickle
