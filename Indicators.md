@@ -28,7 +28,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : nlpoc
 - MODEL_DEF: 
     - PISCES : 1e6*(gom_c+pom_c)
-    - ERGOM :
+    - ERGOM : msi_ergom1_dd (units mmol n/m3)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
@@ -44,9 +44,11 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : troph
 - MODEL_DEF :
     - PISCES : 
-        - PHY : (zoo_c+mes_c) 
-        - ZOO : (dia_c+phy_c)
+        - PHY : (dia_c+phy_c) 
+        - ZOO : (zoo_c+mes_c)
     - ERGOM  :
+        - PHY : (msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb)  (units mmol n/m3)
+        - ZOO : (msi_ergom1_zz) (units mmol n/m3)
     - BFM  :
     - ERSEM  : 
 - ECOSMO def : 
@@ -57,12 +59,12 @@ We gather here the definitions of indicators, and related properties. Note that 
 - spatial : ...
 - temporal : ...
 - python formula : ([**MODEL_DEF**]*h)[:,145:].sum(axis=1).mean(axis=0)
-- units : mmolC/m³/d
+- units : mmolC/m2/d
 - long ref : net_primary_production
 - short ref : npp
 - MODEL_DEF :
     - PISCES : 86400.0\*1.0e3\*12.0*(phy_PPPHY+dia_PPPHY)
-    - ERGOM :
+    - ERGOM : msi_ergom1_NPR (units mmol n/m3/d)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
