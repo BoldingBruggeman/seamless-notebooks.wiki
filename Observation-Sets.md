@@ -78,5 +78,5 @@ Those are used for state perturbation experiments (*Observability*), as well as 
     - PISCES :  
     - ERGOM :
     - BFM :
-    - ERSEM : R4_*, R6_*, Z6_*, P2_*, P3_*, B1_*
+    - ERSEM : R4_\*, R6_\*, Z6_\*, P2_\*, P3_\*, B1_\*
     - ECOSMO : 
