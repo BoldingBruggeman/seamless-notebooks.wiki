@@ -64,7 +64,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : npp
 - MODEL_DEF :
     - PISCES : 86400.0\*1.0e3\*12.0*(phy_PPPHY+dia_PPPHY)
-    - ERGOM : msi_ergom1_NPR (units mmol n/m3/d)
+    - ERGOM : msi_ergom1_NCP? or msi_ergom1_NPR? (units mmol n/m3/d)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
@@ -80,7 +80,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : pH
 - MODEL_DEF : 
     - PISCES : carbonate_PH
-    - ERGOM  :
+    - ERGOM  : O3_pH
     - BFM  :
     - ERSEM  : 
     - ECOSMO  : 
@@ -96,10 +96,10 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : O2
 - MODEL_DEF :
     - PISCES : 1.0e6\*(oxy_O2)
-    - ERGOM def :
-    - BFM def :
-    - ERSEM def : 
-    - ECOSMO def : 
+    - ERGOM  : msi_ergom1_o2
+    - BFM    :
+    - ERSEM  : 
+    - ECOSMO : 
 
 ## Large Phytoplankton Dominance
 
@@ -115,6 +115,8 @@ We gather here the definitions of indicators, and related properties. Note that 
         - LARGE: dia_c
         - TOTAL: dia_c+phy_c
     - ERGOM  :
+        - LARGE: msi_ergom1_pp (units mmol n/m3)
+        - TOTAL: msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb (units mmol n/m3)
     - BFM    :
     - ERSEM  : 
     - ECOSMO : 
@@ -130,7 +132,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : chlMax5
 - MODEL_DEF :
     - PISCES : total_chlorophyll_calculator_result
-    - ERGOM :
+    - ERGOM :  msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb (units mmol n/m3)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
@@ -146,7 +148,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : chlMax5_150
 - MODEL_DEF :
     - PISCES : total_chlorophyll_calculator_result
-    - ERGOM :
+    - ERGOM : msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb (units mmol n/m3)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
@@ -163,7 +165,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : TchlMax
 - MODEL_DEF :
     - PISCES : total_chlorophyll_calculator_result
-    - ERGOM :
+    - ERGOM : msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb (units mmol n/m3)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
@@ -179,7 +181,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 - short ref : ZchlMax
 - MODEL_DEF :
     - PISCES : total_chlorophyll_calculator_result
-    - ERGOM :
+    - ERGOM : msi_ergom1_pp+msi_ergom1_ff+msi_ergom1_bb (units mmol n/m3)
     - BFM :
     - ERSEM : 
     - ECOSMO : 
