@@ -13,9 +13,6 @@ Naming conventions are required for this, to be used in filenames, repository, e
 
 
 **Observations**
-- ocean_colour
-- ...
-**Observations Code **
 - OC
 - ARGO_CHL
 - ARGO_NO3
