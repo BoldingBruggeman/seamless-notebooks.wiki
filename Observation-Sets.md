@@ -5,9 +5,12 @@ Those are used for state perturbation experiments (*Observability*), as well as 
 
 | Observation Set                                |  ref         |
 |------------------------------------------------|--------------|
-| Ocean Colour                                   | ocean_colour |
-| ...                                            |  ...         |
-
+| Ocean Colour                                   |   OC         |
+| Argo Chlorophyll                               |  ARGO_CHL    |
+| Argo Nitrate                                   |  ARGO_NO3    |
+| Argo O2                                        |  ARGO_O2     |
+| Argo CO2                                       |  ARGO_DIC    |
+| Argo POC                                       |  ARGO_POC    |
 
 # Details
 
