@@ -72,7 +72,7 @@ Those are used for state perturbation experiments (*Observability*), as well as 
 
 ## Argo POC
 
-- definition of related perturbation : !! **Somebody please define this formally** !!
+- definition of related perturbation : Slow sinking particulate organic carbon
 - ref : ARGO_POC
 - Model (set of) variable(s) : 
     - PISCES :  
