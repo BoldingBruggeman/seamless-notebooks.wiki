@@ -18,7 +18,7 @@ Those are used for state perturbation experiments (*Observability*), as well as 
 
 - definition of related perturbation : Everything directly related to phytoplankton biomass, maintaining the ratios
 - ref : OC
-- ! In this case only, the perturbation is limited to the upper 100m, using `maxdepth="100"` in the .xml files.
+- ! In this case only, the perturbation is limited to the upper 100m (resp. 5m) for winter (resp. summer) experiments, using `maxdepth="..."` in the .xml files.
 - Model (set of) variable(s) : 
     - PISCES :  dia_c, dia_ch, dia_fe, dia_si, phy_c, phy_ch, phy_fe
     - ERGOM :
