@@ -13,7 +13,7 @@ We gather here the definitions of indicators, and related properties. Note that 
 | Maximum CHL concentration in the upper 5m      |  chlMax5      | mg CHl/m³        |
 | Maximum CHL concentration between 10 and 150m  |  chlMax5_150  | mg CHl/m³        |
 | Day of the Maximum CHL concentration above 5 m |  TchlMax      | day of the year  |
-| Maximum CHL concentration in the upper 5m      |  ZchlMax      | m                |
+| DCM depth                                      |  ZchlMax      | m                |
 
 # Details
 
